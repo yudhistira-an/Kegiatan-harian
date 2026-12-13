@@ -1,0 +1,6 @@
+{
+  "name": "KerjaHarian",
+  "description": "Aplikasi input tugas harian kantor sederhana dengan fitur sinkronisasi offline dan notifikasi pengingat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

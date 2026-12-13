@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">KerjaHarian</string>
+    <string name="notification_channel_name">Pengingat Tugas Kantor</string>
+    <string name="notification_channel_desc">Notifikasi pengingat jadwal tugas harian kantor Anda</string>
+
+    <string name="auth_headline">Catat Tugas Kantor, Tetap Sinkron Offline</string>
+    <string name="auth_subtitle">Kelola prioritas kerja harian Anda dengan penyimpanan lokal otomatis yang tersinkron ke cloud saat kembali online, lengkap dengan notifikasi pengingat.</string>
+    <string name="auth_feature_input">Input tugas harian cepat dengan kategori &amp; prioritas</string>
+    <string name="auth_feature_offline">Tetap bisa tambah &amp; ubah tugas saat tanpa internet</string>
+    <string name="auth_feature_reminder">Notifikasi pengingat tepat waktu sebelum tenggat</string>
+    <string name="auth_sign_in_button">Masuk dengan Google</string>
+    <string name="auth_signing_in">Menghubungkan akun...</string>
+
+    <string name="dashboard_title">Tugas Harian</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_tasks">Tugas</string>
+    <string name="dashboard_overview_title">Dashboard</string>
+    <string name="add_task_fab">Tambah Tugas</string>
+    <string name="search_placeholder">Cari judul atau catatan tugas...</string>
+    <string name="sync_now">Sinkronkan</string>
+    <string name="sign_out">Keluar</string>
+    <string name="test_notification">Uji Notifikasi</string>
+
+    <string name="empty_title">Meja kerja masih bersih</string>
+    <string name="empty_subtitle">Tambahkan tugas harian kantor Anda. Data tetap tersimpan aman secara offline dan otomatis tersinkron saat terhubung internet.</string>
+    <string name="empty_filtered_title">Tidak ada tugas yang cocok</string>
+    <string name="empty_filtered_subtitle">Coba ubah kata kunci pencarian atau pilih filter status lainnya.</string>
+
+    <string name="editor_new_title">Tugas Kantor Baru</string>
+    <string name="editor_edit_title">Edit Tugas Kantor</string>
+    <string name="editor_save">Simpan Tugas</string>
+    <string name="editor_delete">Hapus Tugas</string>
+    <string name="editor_cancel">Batal</string>
+    <string name="permission_notif_rationale">Aktifkan izin notifikasi agar KerjaHarian dapat mengirimkan pengingat tugas tepat waktu.</string>
+    <string name="permission_notif_enable">Izinkan Notifikasi</string>
+</resources>

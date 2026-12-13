@@ -1,0 +1,78 @@
+{
+  "entities": {
+    "OfficeTask": {
+      "title": "OfficeTask",
+      "description": "A daily office task belonging to an authenticated user, supporting offline creation/edits and local reminder scheduling.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated Firebase user UID owning this task."
+        },
+        "title": {
+          "type": "string",
+          "description": "Short task title (1 to 120 characters)."
+        },
+        "description": {
+          "type": "string",
+          "description": "Optional detailed office notes (0 to 500 characters)."
+        },
+        "category": {
+          "type": "string",
+          "enum": ["RAPAT", "LAPORAN", "ADMINISTRASI", "KOORDINASI", "LAINNYA"],
+          "description": "Office task category."
+        },
+        "priority": {
+          "type": "string",
+          "enum": ["TINGGI", "SEDANG", "RENDAH"],
+          "description": "Task priority level."
+        },
+        "completed": {
+          "type": "boolean",
+          "description": "Whether the task is completed."
+        },
+        "reminderEnabled": {
+          "type": "boolean",
+          "description": "Whether a local reminder notification is enabled."
+        },
+        "reminderTimeMillis": {
+          "type": "integer",
+          "description": "Optional UTC epoch milliseconds for scheduled reminder notification."
+        },
+        "dueDateMillis": {
+          "type": "integer",
+          "description": "Optional UTC epoch milliseconds for target work date."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() on creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() on create and update."
+        }
+      },
+      "required": [
+        "userId",
+        "title",
+        "description",
+        "category",
+        "priority",
+        "completed",
+        "reminderEnabled",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/tasks/{taskId}": {
+      "schema": {
+        "$ref": "#/entities/OfficeTask"
+      },
+      "description": "User-scoped daily office tasks collection with offline-first sync."
+    }
+  }
+}
